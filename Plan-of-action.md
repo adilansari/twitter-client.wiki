@@ -1,0 +1,4 @@
+- Implement simple activity
+    - `onCreate()` -> fire http GET to twitter API
+- Fetch results into models __TWEETS, USERS__.
+    - Per model persist into DB.
