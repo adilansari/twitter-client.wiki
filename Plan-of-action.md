@@ -1,4 +1,8 @@
 - Implement simple activity
-    - `onCreate()` -> fire http GET to twitter API
-- Fetch results into models __TWEETS, USERS__.
-    - Per model persist into DB.
+- do active android setup
+- do utils date class for tweet model
+- complete model class
+    - `save()`
+- look for sorting by default by timestamp
+- do call populate offline and check verify DB
+- UI
