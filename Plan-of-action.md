@@ -1,10 +1,10 @@
-- [ ] Implement simple activity
-- [ ] do active android setup
-- [ ] do utils date class for tweet model
-- [ ] complete model class
+- [x] Implement simple activity
+- [x] do active android setup
+- [x] do utils date class for tweet model
+- [x] complete model class
     - `save()`
-- [ ] look for sorting by default by timestamp
-- [ ] UI
+- [x] look for sorting by default by timestamp
+- [x] UI
 - [ ] Adapter
 - [ ] hookup adapter
 - [ ] do call populate offline and check verify DB
