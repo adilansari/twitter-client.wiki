@@ -1,8 +1,11 @@
-- Implement simple activity
-- do active android setup
-- do utils date class for tweet model
-- complete model class
+- [ ] Implement simple activity
+- [ ] do active android setup
+- [ ] do utils date class for tweet model
+- [ ] complete model class
     - `save()`
-- look for sorting by default by timestamp
-- do call populate offline and check verify DB
-- UI
+- [ ] look for sorting by default by timestamp
+- [ ] UI
+- [ ] Adapter
+- [ ] hookup adapter
+- [ ] do call populate offline and check verify DB
+- [ ] vectors or pngs
