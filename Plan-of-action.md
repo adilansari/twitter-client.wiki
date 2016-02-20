@@ -5,7 +5,10 @@
     - `save()`
 - [x] look for sorting by default by timestamp
 - [x] UI
-- [ ] Adapter
-- [ ] hookup adapter
-- [ ] do call populate offline and check verify DB
-- [ ] vectors or pngs
+- [x] Adapter
+- [x] hookup adapter
+- [x] do call populate offline and check verify DB
+- [x] vectors or pngs
+- [ ] infinite pagination
+- [ ] swipe refresh
+- [ ] Compose button
